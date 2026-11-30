@@ -303,7 +303,17 @@ Medir la distancia a un objeto. En esta práctica, si el objeto está a menos de
 
 
 
+**¿Qué es un servomotor?**
+
+Un servomotor es un motor que puede colocarse en una posición concreta. A diferencia de un motor normal, no gira continuamente sin control, sino que se mueve hasta alcanzar el ángulo que le indica el programa. Se utiliza, por ejemplo, para mover brazos, puertas o piezas de un robot.
+
+**¿Cómo funciona el montaje?**
+
+El servomotor se conecta a la placa Arduino mediante sus cables de alimentación y de control. Arduino envía una señal al servomotor para indicarle la posición a la que tiene que moverse.
+
 **¿Cómo funciona el código?**
+
+El programa controla el movimiento del servomotor. Primero prepara el control del motor y después le indica el ángulo que debe alcanzar. Cuando recibe una nueva orden, el servomotor se mueve hasta esa posición. Así podemos controlar su movimiento desde Arduino.
 
 <img width="465" height="291" alt="image" src="https://github.com/user-attachments/assets/7e8b6cec-b261-4b1b-8fd2-b563bec37d9b" />
 
