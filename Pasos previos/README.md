@@ -4,9 +4,7 @@
 ## Reto 1: Dos LED alternativos
 
 ### Diagrama de flujo
-<p align="center">
-<img src="Imágenes/diagrama 1.png" width="400" alt=/>
-</p>
+<img width="281" height="800" alt="image" src="https://github.com/user-attachments/assets/a2b0f710-3f66-42dc-b32e-87681dcc13b6" />
 
 
 
@@ -64,11 +62,8 @@ Conseguir que dos LED se enciendan uno después del otro. Cuando uno está encen
 ## Reto 2: LED y pulsador
 
 ### Diagrama de flujo
-<p align="center">
-<img src="Imágenes/diagrama 2.png" width="400" alt="Diagrama de flujo del reto 2"/>
-</p>
 
-
+<img width="703" height="740" alt="image" src="https://github.com/user-attachments/assets/af28ac88-2f53-41fd-a638-da9929c69f99" />
 
 
 ### ¿Qué queremos conseguir?
@@ -96,9 +91,9 @@ En este reto usamos un botón para controlar un LED. Al pulsar el botón, el LED
 ## Reto 3: Potenciómetro y Monitor Serie
 
 ### Diagrama de flujo
-<p align="center">
-<img src="Imágenes/diagrma 3.png" width="400" alt="Diagrama de flujo del reto 3"/>
-</p>
+
+<img width="840" height="682" alt="image" src="https://github.com/user-attachments/assets/6eaa5714-4679-49b3-820f-04ba93dca172" />
+
 
 
 
@@ -132,9 +127,9 @@ Leer el potenciómetro y ver su valor en el ordenador. Si lo giramos, el número
 ## Reto 4: Lectura del potenciómetro
 
 ### Diagrama de flujo
-<p align="center">
-<img src="Imágenes/diagrama 4.png" width="400" alt="Diagrama de flujo del reto 4"/>
-</p>
+
+<img width="850" height="923" alt="image" src="https://github.com/user-attachments/assets/8e836b44-c55a-4ddf-9c5d-540d533ee724" />
+
 
 
 
@@ -163,9 +158,8 @@ En este reto leemos un potenciómetro conectado a A0 y vemos el número en el Mo
 ## Reto 5: PWM y brillo de un LED
 
 ### Diagrama de flujo
-<p align="center">
-<img src="Imágenes/diagrama 5.png" width="400" alt="Diagrama de flujo del reto 5"/>
-</p>
+
+<img width="880" height="1107" alt="image" src="https://github.com/user-attachments/assets/f2b1d4a1-1740-4ba9-a270-aade179b8307" />
 
 
 
@@ -209,9 +203,8 @@ PWM es una manera de hacer que un LED brille más o menos. Arduino lo enciende y
 ## Reto 6: Sensor ultrasónico
 
 ### Diagrama de flujo
-<p align="center">
-<img src="Imágenes/diagrama 6.png" width="400" alt="Diagrama de flujo del reto 6"/>
-</p>
+
+<img width="931" height="1151" alt="image" src="https://github.com/user-attachments/assets/2458696a-6eec-444d-a848-2299adf78459" />
 
 
 
