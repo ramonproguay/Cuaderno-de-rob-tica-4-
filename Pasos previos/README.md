@@ -318,9 +318,6 @@ https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
 
 <img width="465" height="354" alt="image" src="https://github.com/user-attachments/assets/55457ce7-073d-48d8-aaf8-5f3080c2633d" />
 
-
-https://github.com/user-attachments/assets/4a79091a-6840-480a-885b-855db9f5af3b
-
 **¿Cómo funciona el código?**
 
 1. `#include <Servo.h>` añade la librería que permite controlar el servomotor desde Arduino.
@@ -332,6 +329,10 @@ https://github.com/user-attachments/assets/4a79091a-6840-480a-885b-855db9f5af3b
 7. `map(valorPotenciometro, 0, 1023, 0, 180)` transforma ese valor en un ángulo entre 0 y 180 grados.
 8. `miServo.write(angulo)` mueve el servomotor hasta el ángulo calculado.
 9. `delay(15)` espera 15 milisegundos antes de repetir el proceso.
+
+
+https://github.com/user-attachments/assets/4a79091a-6840-480a-885b-855db9f5af3b
+
 
 
 ## Servomotor no dirigido 6
