@@ -318,11 +318,6 @@ https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
 <img width="224" height="393" alt="image" src="https://github.com/user-attachments/assets/1ec4cb9f-f8af-4307-ac22-67f773dbb54c" />
 
 
-
-
-
-https://github.com/user-attachments/assets/6280a574-45b4-4654-a6b3-cbea819a6efe
-
 **¿Cómo funciona el código?**
 
 1. `#include <Servo.h>` añade la librería necesaria para controlar el servomotor.
@@ -332,6 +327,12 @@ https://github.com/user-attachments/assets/6280a574-45b4-4654-a6b3-cbea819a6efe
 5. Después, `miServo.write(90)` lo mueve hasta los 90 grados y espera otro segundo.
 6. Por último, `miServo.write(180)` lo mueve hasta los 180 grados y vuelve a esperar un segundo.
 7. Al terminar, el programa vuelve a empezar y repite los tres movimientos.
+
+
+
+https://github.com/user-attachments/assets/6280a574-45b4-4654-a6b3-cbea819a6efe
+
+
 
 
 ## Servomotor no dirigido 5
