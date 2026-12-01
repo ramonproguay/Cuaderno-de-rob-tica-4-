@@ -335,11 +335,19 @@ https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
 
 https://github.com/user-attachments/assets/4a79091a-6840-480a-885b-855db9f5af3b
 
+**¿Cómo funciona el código?**
 
+1. `#include <Servo.h>` añade la librería que permite controlar el servomotor desde Arduino.
+2. `Servo miServo;` crea el servomotor y le pone el nombre `miServo`.
+3. `int potenciometro = A0;` indica que el potenciómetro está conectado a la entrada analógica A0.
+4. Se crean las variables `valorPotenciometro` y `angulo` para guardar la lectura del potenciómetro y el ángulo del servomotor.
+5. En `setup()`, `miServo.attach(5)` conecta el control del servomotor al pin 5.
+6. En `loop()`, `analogRead(potenciometro)` lee el valor del potenciómetro, que puede ir de 0 a 1023.
+7. `map(valorPotenciometro, 0, 1023, 0, 180)` transforma ese valor en un ángulo entre 0 y 180 grados.
+8. `miServo.write(angulo)` mueve el servomotor hasta el ángulo calculado.
+9. `delay(15)` espera 15 milisegundos antes de repetir el proceso.
 
-
-
-
+**En resumen:** al girar el potenciómetro, cambia el ángulo del servomotor. Así podemos controlar su posición con el potenciómetro.
 
 ## Servomotor no dirigido 6
 
