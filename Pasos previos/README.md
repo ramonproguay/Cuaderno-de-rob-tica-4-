@@ -314,6 +314,42 @@ https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
 
 ## Servomotor no dirigido 4
 
+
+<img width="224" height="393" alt="image" src="https://github.com/user-attachments/assets/1ec4cb9f-f8af-4307-ac22-67f773dbb54c" />
+
+
+
+
+
+https://github.com/user-attachments/assets/6280a574-45b4-4654-a6b3-cbea819a6efe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Servomotor no dirigido 5
 
 <img width="465" height="354" alt="image" src="https://github.com/user-attachments/assets/55457ce7-073d-48d8-aaf8-5f3080c2633d" />
