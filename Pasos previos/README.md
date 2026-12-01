@@ -295,36 +295,25 @@ Medir la distancia a un objeto. En esta práctica, si el objeto está a menos de
 
 ##  7 Servomotor
 
-
-
 <img width="583" height="355" alt="image" src="https://github.com/user-attachments/assets/e166ff16-9500-4e76-a29c-564d602a9cbe" />
-
-
-
-
-
-**¿Qué es un servomotor?**
-
-Un servomotor es un motor que puede colocarse en una posición concreta. A diferencia de un motor normal, no gira continuamente sin control, sino que se mueve hasta alcanzar el ángulo que le indica el programa. Se utiliza, por ejemplo, para mover brazos, puertas o piezas de un robot.
-
-**¿Cómo funciona el montaje?**
-
-El servomotor se conecta a la placa Arduino mediante sus cables de alimentación y de control. Arduino envía una señal al servomotor para indicarle la posición a la que tiene que moverse.
-
-**¿Cómo funciona el código?**
-
-El programa controla el movimiento del servomotor. Primero prepara el control del motor y después le indica el ángulo que debe alcanzar. Cuando recibe una nueva orden, el servomotor se mueve hasta esa posición. Así podemos controlar su movimiento desde Arduino.
 
 <img width="465" height="291" alt="image" src="https://github.com/user-attachments/assets/7e8b6cec-b261-4b1b-8fd2-b563bec37d9b" />
 
+**¿Cómo funciona el código?**
 
+1. `#include <Servo.h>` añade la librería necesaria para controlar el servomotor.
+2. `Servo Servea;` crea el servomotor y le da el nombre `Servea`.
+3. En `setup()`, `Servea.attach(3)` indica que la señal del servomotor está conectada al pin 3 de Arduino.
+4. En `loop()`, `Servea.write(180)` hace que el servomotor gire hasta los 180 grados.
+5. `delay(1000)` espera un segundo.
+6. Después, `Servea.write(0)` devuelve el servomotor a la posición de 0 grados.
+7. Otro `delay(1000)` espera un segundo antes de repetir el proceso.
 
+**En resumen:** el servomotor se mueve primero hasta los 180 grados, espera un segundo y vuelve a 0 grados. Este movimiento se repite continuamente.
+
+**Nota:** en el comentario del código pone pin 9, pero la instrucción `Servea.attach(3)` utiliza el pin 3.
 
 https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
-
-
-
-
 
 ## Servomotor no dirigido 4
 
