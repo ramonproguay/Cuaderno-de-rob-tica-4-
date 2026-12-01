@@ -90,7 +90,6 @@ En este reto usamos un botón para controlar un LED. Al pulsar el botón, el LED
 4. Si está pulsado, apaga el LED.
 5. Si no está pulsado, enciende el LED.
 
-**En resumen:** el botón manda información a Arduino y Arduino decide si el LED se enciende o se apaga.
 
 ---
 
@@ -309,9 +308,7 @@ Medir la distancia a un objeto. En esta práctica, si el objeto está a menos de
 6. Después, `Servea.write(0)` devuelve el servomotor a la posición de 0 grados.
 7. Otro `delay(1000)` espera un segundo antes de repetir el proceso.
 
-**En resumen:** el servomotor se mueve primero hasta los 180 grados, espera un segundo y vuelve a 0 grados. Este movimiento se repite continuamente.
 
-**Nota:** en el comentario del código pone pin 9, pero la instrucción `Servea.attach(3)` utiliza el pin 3.
 
 https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
 
@@ -336,7 +333,6 @@ https://github.com/user-attachments/assets/4a79091a-6840-480a-885b-855db9f5af3b
 8. `miServo.write(angulo)` mueve el servomotor hasta el ángulo calculado.
 9. `delay(15)` espera 15 milisegundos antes de repetir el proceso.
 
-**En resumen:** al girar el potenciómetro, cambia el ángulo del servomotor. Así podemos controlar su posición con el potenciómetro.
 
 ## Servomotor no dirigido 6
 
