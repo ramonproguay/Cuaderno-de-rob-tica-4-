@@ -323,31 +323,15 @@ https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
 
 https://github.com/user-attachments/assets/6280a574-45b4-4654-a6b3-cbea819a6efe
 
+**¿Cómo funciona el código?**
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+1. `#include <Servo.h>` añade la librería necesaria para controlar el servomotor.
+2. `Servo miServo;` crea el servomotor y le da el nombre `miServo`.
+3. En `setup()`, `miServo.attach(9)` indica que el cable de señal del servomotor está conectado al pin digital 9.
+4. En `loop()`, `miServo.write(0)` coloca el servomotor en la posición de 0 grados y `delay(1000)` espera un segundo.
+5. Después, `miServo.write(90)` lo mueve hasta los 90 grados y espera otro segundo.
+6. Por último, `miServo.write(180)` lo mueve hasta los 180 grados y vuelve a esperar un segundo.
+7. Al terminar, el programa vuelve a empezar y repite los tres movimientos.
 
 
 ## Servomotor no dirigido 5
