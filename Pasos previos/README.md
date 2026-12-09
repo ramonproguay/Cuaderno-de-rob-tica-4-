@@ -308,7 +308,8 @@ https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
 ## Servomotor no dirigido 4
 
 
-<img width="224" height="393" alt="image" src="https://github.com/user-attachments/assets/1ec4cb9f-f8af-4307-ac22-67f773dbb54c" />
+<img width="443" height="376" alt="image" src="https://github.com/user-attachments/assets/8c0019be-6594-41a4-a89c-8f04ca28a51c" />
+
 
 
 **¿Cómo funciona el código?**
@@ -323,7 +324,10 @@ https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
 
 
 
-https://github.com/user-attachments/assets/6280a574-45b4-4654-a6b3-cbea819a6efe
+
+https://github.com/user-attachments/assets/1c3521ca-c635-4c68-82fd-26eb452fe790
+
+
 
 
 
