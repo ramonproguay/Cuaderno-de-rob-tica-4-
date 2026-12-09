@@ -308,22 +308,42 @@ https://github.com/user-attachments/assets/f7be35c1-69cc-44e9-9503-cf7f408d5496
 ## Servomotor no dirigido 4
 
 
-<img width="443" height="376" alt="image" src="https://github.com/user-attachments/assets/8c0019be-6594-41a4-a89c-8f04ca28a51c" />
+```cpp
+#include <Servo.h>
+
+Servo miServo;
+
+void setup() {
+  miServo.attach(3);
+}
+
+void loop() {
+
+  // Girar de 0 a 180 grados
+  for (int angulo = 0; angulo <= 180; angulo++) {
+    miServo.write(angulo);
+    delay(15);
+  }
+
+  // Volver de 180 a 0 grados
+  for (int angulo = 180; angulo >= 0; angulo--) {
+    miServo.write(angulo);
+    delay(15);
+  }
+}
+```
 
 
 
 **¿Cómo funciona el código?**
 
-1. `#include <Servo.h>` añade la librería necesaria para controlar el servomotor.
+1. `#include <Servo.h>` añade la librería para controlar el servomotor.
 2. `Servo miServo;` crea el servomotor y le da el nombre `miServo`.
-3. En `setup()`, `miServo.attach(9)` indica que el cable de señal del servomotor está conectado al pin digital 9.
-4. En `loop()`, `miServo.write(0)` coloca el servomotor en la posición de 0 grados y `delay(1000)` espera un segundo.
-5. Después, `miServo.write(90)` lo mueve hasta los 90 grados y espera otro segundo.
-6. Por último, `miServo.write(180)` lo mueve hasta los 180 grados y vuelve a esperar un segundo.
-7. Al terminar, el programa vuelve a empezar y repite los tres movimientos.
-
-
-
+3. En `setup()`, `miServo.attach(3)` indica que el servomotor está conectado al pin digital 3.
+4. El primer bucle `for` empieza con el ángulo en 0 y lo aumenta de uno en uno hasta llegar a 180 grados.
+5. Dentro del bucle, `miServo.write(angulo)` mueve el servomotor al ángulo indicado y `delay(15)` espera 15 milisegundos.
+6. El segundo bucle `for` empieza en 180 grados y va disminuyendo el ángulo de uno en uno hasta llegar a 0.
+7. Al terminar, el programa vuelve a empezar y repite el movimiento.
 
 https://github.com/user-attachments/assets/1c3521ca-c635-4c68-82fd-26eb452fe790
 
