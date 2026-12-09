@@ -357,15 +357,16 @@ https://github.com/user-attachments/assets/bf71dd28-1fd5-4d2c-9152-d67800094b20
 
 <img width="320" height="485" alt="image" src="https://github.com/user-attachments/assets/5508aa47-987e-4cca-98c4-726259c5ab9e" />
 
+**¿Cómo funciona el código?**
 
-
-
-
-
-
-
-
-
-
-
+1. `#include <Servo.h>` añade la librería para controlar el servomotor.
+2. `#include "Ultrasonic.h"` añade la librería que permite utilizar el sensor ultrasónico.
+3. `TRIG 12` y `ECHO 11` indican los pines que utiliza el sensor para enviar y recibir la señal.
+4. `Ultrasonic OurModule(TRIG, ECHO)` crea el sensor ultrasónico con esos dos pines.
+5. En `setup()`, `Servo.attach(3)` conecta el servomotor al pin 3 y `Serial.begin(9000)` inicia la comunicación serie a 9000 baudios.
+6. En `loop()`, el programa espera 100 milisegundos y después `OurModule.Ranging(CM)` mide la distancia al objeto en centímetros.
+7. `map(distancia, 0, 51, 0, 180)` convierte la distancia medida, de un rango de 0 a 51 cm, en un ángulo de 0 a 180 grados.
+8. `Serial.println(valor)` muestra el ángulo calculado en el Monitor Serie.
+9. `Servo.write(valor)` mueve el servomotor hasta el ángulo indicado.
+10. El programa espera otros 100 milisegundos y vuelve a medir la distancia.
 
