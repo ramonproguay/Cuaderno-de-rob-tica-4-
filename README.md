@@ -17,5 +17,4 @@ Me gustan el fútbol y la robótica.
 
 ###  Mi cuaderno
  **[Entrar a los retos y actividades](Pasos%20previos/README.md)**
-
- **[Lectura](Pasos%20previos/PlanLector.md)**
+ **[Lectura](Pasos%20previos/Plan Lector.md)**
